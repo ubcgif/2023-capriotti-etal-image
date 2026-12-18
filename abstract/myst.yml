@@ -38,13 +38,11 @@ project:
     - joint inversion
     - carbon storage
     - open-source
-site:
-  template: article-theme
-  actions:
+  downloads:
     - title: PDF
       url: presentation/capriotti_2023_inversions.pdf
-      static: true
     - title: Slides
       url: presentation/Capriotti_IMAGE_2023.pdf
-      static: true
+site:
+  template: article-theme
   # domains: []
